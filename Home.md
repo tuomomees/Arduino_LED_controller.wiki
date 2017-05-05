@@ -1,4 +1,5 @@
-Esittely
+# **Esittely**
+
 Arduino LED-kontrollerin koodilla Arduinoa voidaan käyttää ledinauhan ohjaimena. Ohjelmoitavissa olevia toimintoja on mm.  1. kellonaika, jolloin ledit käynnistyvät ja sammuvat
 2. etäisyys, jolloin ledinauha vaihtaa "hengittävästä" tasaisesti palavaan "modeen"
 3. ledien kirkkaus
