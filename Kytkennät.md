@@ -1,0 +1,1 @@
+![Kuvasta näkyy tarvittavat kytkennät](https://github.com/tuomomees/Arduino_LED_controller/blob/master/Arduino_LED_controller.png)
